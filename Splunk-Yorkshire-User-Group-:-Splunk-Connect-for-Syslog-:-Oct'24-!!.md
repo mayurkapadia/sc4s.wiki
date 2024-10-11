@@ -1,10 +1,12 @@
-1. SC4S Runtime Used
+# Demo
 
-2. Shell script to configure SC4S.
+1. **SC4S Runtime Used**
 
-3. Ingesting Data via SC4S
+2. **Shell script to configure SC4S**.
 
-4. Podman Useful Commands
+3. **Ingesting Data via SC4S**
+
+4. **Podman Useful Commands**
 
 * List Podman Container
      `podman ls`
