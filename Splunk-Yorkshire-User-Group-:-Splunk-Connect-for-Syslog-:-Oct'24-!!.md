@@ -1,5 +1,3 @@
-SC4S Splunk Yorkshire User group Oct'241.  wiki!!
-
 1. SC4S Runtime Used
 
 2. Shell script to configure SC4S.
