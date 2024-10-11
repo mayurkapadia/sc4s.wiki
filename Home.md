@@ -9,12 +9,12 @@ SC4S Splunk Yorkshire User group Oct'241.  wiki!!
 4. Podman Useful Commands
 
 * List Podman Container
-> > `podman ls`
+     `podman ls`
 
 * Exec into Podman Container
-> > `podman exec -it <<container id>> /bin/bash`
+     `podman exec -it <<container id>> /bin/bash`
 
 * Check Podman SC4S Logs
-> > `podman logs SC4S`
+     `podman logs SC4S`
 
 5. SC4S Useful Commands
