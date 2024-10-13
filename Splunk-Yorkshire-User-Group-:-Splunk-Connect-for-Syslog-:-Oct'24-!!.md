@@ -1,10 +1,13 @@
 # Demo
 
 1. **SC4S Runtime Used**
+    Podman ^ RHEL ec2 instance
 
-2. **Shell script to configure SC4S**.
+2. **Configure Splunk**.
 
-3. **Ingesting Data via SC4S**
+3. **Configure OS and Podman**.
+
+4. **Ingesting Data via SC4S**
 
 4. **Podman Useful Commands**
 
