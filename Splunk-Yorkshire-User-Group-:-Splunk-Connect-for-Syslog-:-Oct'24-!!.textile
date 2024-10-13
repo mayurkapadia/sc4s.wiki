@@ -29,14 +29,12 @@
 
 3. **Configure OS and Podman**.
      SC4S setup (using **RHEL**)
-
-     Set the host OS kernel to match the **default receiver buffer of SC4S**, which is set to 16MB.
+Set the host OS kernel to match the **default receiver buffer of SC4S**, which is set to 16MB.
      
-     a. Add the following to /etc/sysctl.conf
->        net.core.rmem_default = 17039360
->        net.core.rmem_max = 17039360
-     b. Apply to the kernel
->        sysctl -p
+    * Add the following to /etc/sysctl.conf
+> >     net.core.rmem_default = 17039360
+> >     net.core.rmem_max = 17039360
+    * Apply to the kernel : `sysctl -p`
         
 4.  Ensure the kernel is not dropping packets: `netstat -su | grep "receive errors"`
 
@@ -48,9 +46,9 @@
 7.  Create a **Podman local volume** that will contain the disk buffer files and other SC4S state files:`sudo podman volume create splunk-sc4s-var`
 
 8. **Create directories** to be used as a mount point for local overrides and configurations:
->         `mkdir /opt/sc4s/local`
->         `mkdir /opt/sc4s/archive`
->         `mkdir /opt/sc4s/tls`
+>         mkdir /opt/sc4s/local
+>         mkdir /opt/sc4s/archive
+>         mkdir /opt/sc4s/tls
 
 9. **Create the environment file** `/opt/sc4s/env_file` and replace the **HEC_URL** and **HEC_TOKEN** as necessary:
 >   `SC4S_DEST_SPLUNK_HEC_DEFAULT_URL=https://your.splunk.instance:8088`
