@@ -40,7 +40,7 @@ sysctl -p
 netstat -su | grep "receive errors"
 ```
 # Create the systemd unit file /lib/systemd/system/sc4s.service.
-Copy and paste from the SC4S sample unit file (Docker) or SC4S sample unit file (Podman).
+Copy and paste from the [Sample Podman unit file](https://splunk.github.io/splunk-connect-for-syslog/main/gettingstarted/podman-systemd-general/#unit-file).
 
 # Install Podman or Docker:
 ```
@@ -48,7 +48,7 @@ sudo yum -y install podman
 ```
 # Create a Podman/Docker local volume that will contain the disk buffer files and other SC4S state files (choose one in the command below):
 ```
-sudo podman|docker volume create splunk-sc4s-var
+sudo podman volume create splunk-sc4s-var
 ```
 # Create directories to be used as a mount point for local overrides and configurations:
 ```
@@ -70,7 +70,7 @@ sudo systemctl start sc4s
 ```
 # Check podman/docker logs for errors:
 ```
-sudo podman|docker logs SC4S
+sudo podman logs SC4S
 ```
 # Search on Splunk for successful installation of SC4S:
 ```
