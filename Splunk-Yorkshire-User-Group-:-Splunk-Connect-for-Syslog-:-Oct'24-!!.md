@@ -25,8 +25,7 @@
     * osnix
     * _metrics (Optional opt-in for SC4S operational metrics; ensure this is created as a metrics index)
 
-   Create a HEC token for SC4S. When filling out the form for the token, leave the “Selected Indexes” pane blank and specify that a lastChanceIndex be  
-   created so that all data received by SC4S will have a target destination in Splunk.
+   Create a HEC token for SC4S. When filling out the form for the token, leave the “Selected Indexes” pane blank and specify that a lastChanceIndex be created so that all data received by SC4S will have a target destination in Splunk.
 
 3. **Configure OS and Podman**.
 
